@@ -1,0 +1,6 @@
+@PoprawaKolokwiumAPBD_HostAddress = http://localhost:5075
+
+GET {{PoprawaKolokwiumAPBD_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
